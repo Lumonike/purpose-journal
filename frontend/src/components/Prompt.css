@@ -1,0 +1,64 @@
+.prompt {
+  border-bottom: 1px solid var(--border);
+  padding: 0.1rem 0;
+}
+
+.prompt:last-child {
+  border-bottom: none;
+}
+
+.prompt-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  background: transparent;
+  color: var(--text);
+  padding: 0.75rem 0;
+  border-radius: 0;
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+}
+
+.prompt-toggle:hover {
+  color: var(--accent);
+  background: transparent;
+}
+
+.prompt-label {
+  flex: 1;
+}
+
+.prompt-badge {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+  letter-spacing: 0.04em;
+  opacity: 0.8;
+}
+
+.prompt-arrow {
+  font-size: 1.1rem;
+  color: var(--text-faint);
+  min-width: 1ch;
+  text-align: right;
+}
+
+.prompt--featured .prompt-label {
+  font-style: italic;
+}
+
+.prompt--extra .prompt-label {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.prompt textarea {
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+}

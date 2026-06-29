@@ -1,0 +1,49 @@
+.info-modal {
+  max-width: 600px;
+}
+
+.info-section {
+  margin-bottom: 1.4rem;
+}
+
+.info-section h3 {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.info-section p {
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.info-section p:last-child {
+  margin-bottom: 0;
+}
+
+.info-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem 1rem;
+  margin-top: 0.5rem;
+}
+
+.info-list li {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.info-list li::before {
+  content: "— ";
+  color: var(--text-faint);
+}
+
+.info-section--last {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}

@@ -1,0 +1,60 @@
+.ffts-page {
+  min-height: calc(100dvh - 52px);
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.ffts-inner {
+  width: 100%;
+  max-width: 520px;
+}
+
+.ffts-header {
+  margin-bottom: 2rem;
+}
+
+.ffts-header h2 {
+  font-style: italic;
+  font-weight: normal;
+  margin-bottom: 0.4rem;
+}
+
+.ffts-empty {
+  margin-top: 3rem;
+  text-align: center;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.ffts-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ffts-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+}
+
+.ffts-content {
+  margin-bottom: 0.65rem;
+  white-space: pre-wrap;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.ffts-item-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ffts-delete {
+  font-size: 0.78rem;
+  padding: 0.25rem 0.6rem;
+}

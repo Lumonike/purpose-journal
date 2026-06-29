@@ -1,0 +1,299 @@
+.admin-login-wrap {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  background: var(--bg);
+}
+
+.admin-login-box {
+  width: 100%;
+  max-width: 340px;
+}
+
+.admin-login-title {
+  font-style: italic;
+  font-weight: normal;
+  margin-bottom: 1.75rem;
+  font-size: 1.5rem;
+}
+
+/* ─── Dashboard ─────────────────────────────────────────────────────────────── */
+.admin-page {
+  min-height: 100dvh;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.admin-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.admin-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.admin-header h1 {
+  font-style: italic;
+  font-weight: normal;
+  font-size: 1.5rem;
+}
+
+/* ─── Stats strip ────────────────────────────────────────────────────────────── */
+.admin-stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.admin-stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.8rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.admin-stat-val {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.1;
+}
+
+.admin-stat-label {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+/* ─── Table ──────────────────────────────────────────────────────────────────── */
+.admin-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.admin-table th {
+  font-family: var(--font-ui);
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  padding: 0.65rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  white-space: nowrap;
+}
+
+.admin-table td {
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-table tr:hover td {
+  background: var(--surface);
+}
+
+.admin-username {
+  font-weight: 600;
+}
+
+.admin-contact {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.admin-num {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.admin-date {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.admin-2fa-on {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: var(--success);
+  font-weight: 600;
+}
+
+.admin-delete {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  white-space: nowrap;
+}
+
+/* ─── Tabs ───────────────────────────────────────────────────────────────────── */
+.admin-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.admin-tab {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 0.55rem 1.1rem;
+  margin-bottom: -1px;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.admin-tab:hover { color: var(--text); }
+.admin-tab--active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+.admin-tab-content { min-height: 200px; }
+
+/* ─── FFT leaderboard extras ─────────────────────────────────────────────────── */
+.admin-rank {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  width: 2rem;
+  text-align: center;
+}
+
+.admin-fft-content {
+  max-width: 420px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.admin-votes {
+  font-weight: 700;
+  color: var(--success);
+}
+
+/* ─── Banner ─────────────────────────────────────────────────────────────────── */
+.admin-banner {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--success);
+  background: color-mix(in srgb, var(--success) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--success) 30%, transparent);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.85rem;
+  margin-bottom: 1rem;
+}
+
+/* ─── Restore ─────────────────────────────────────────────────────────────────── */
+.admin-restore {
+  max-width: 480px;
+}
+
+.admin-restore-desc {
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+
+.admin-file-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.admin-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.admin-file-name {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.admin-restore-preview {
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.admin-restore-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.admin-restore-row:last-of-type { border-bottom: none; }
+.admin-restore-row span:first-child { color: var(--text-muted); }
+
+.admin-restore-result {
+  margin-top: 1.25rem;
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+.admin-ok { color: var(--success); }
+
+.admin-temp-pw {
+  margin-top: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  background: color-mix(in srgb, var(--danger) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--danger) 25%, transparent);
+  border-radius: var(--radius);
+}
+.admin-temp-pw p { margin-bottom: 0.4rem; font-size: 0.82rem; color: var(--text-muted); }
+.admin-temp-pw code {
+  font-family: monospace;
+  font-size: 1rem;
+  color: var(--text);
+  letter-spacing: 0.05em;
+  user-select: all;
+}

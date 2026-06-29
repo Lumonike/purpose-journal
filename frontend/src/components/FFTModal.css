@@ -1,0 +1,122 @@
+.fft-modal {
+  max-width: 460px;
+}
+
+.fft-body {
+  padding-top: 0.5rem;
+}
+
+.fft-label {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.fft-sub {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.fft-loading {
+  text-align: center;
+  color: var(--text-faint);
+  font-style: italic;
+  padding: 2rem 0;
+}
+
+.fft-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.fft-textarea {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  outline: none;
+  resize: vertical;
+  transition: border-color var(--transition);
+}
+.fft-textarea:focus {
+  border-color: var(--border-focus);
+}
+
+.fft-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+
+.fft-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.fft-item {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 0.9rem;
+}
+
+.fft-item--mine {
+  border-color: var(--accent);
+  border-style: dashed;
+}
+
+.fft-content {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  white-space: pre-wrap;
+}
+
+.fft-item-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fft-mine-label {
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  color: var(--accent);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.fft-vote-group {
+  display: flex;
+  gap: 0.15rem;
+}
+
+.fft-vote {
+  font-size: 0.95rem;
+  padding: 0.15rem 0.35rem;
+  color: var(--text-faint);
+  transition: color 0.1s, background 0.1s;
+}
+.fft-vote--up   { color: var(--success); }
+.fft-vote--down { color: var(--danger); }
+
+/* Active (selected) vote — solid background so it reads as "chosen" */
+.fft-vote--active {
+  border-radius: 4px;
+}
+.fft-vote--up.fft-vote--active {
+  background: color-mix(in srgb, var(--success) 15%, transparent);
+  font-weight: 700;
+}
+.fft-vote--down.fft-vote--active {
+  background: color-mix(in srgb, var(--danger) 15%, transparent);
+  font-weight: 700;
+}

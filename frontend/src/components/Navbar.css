@@ -1,0 +1,109 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar-brand {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  font-style: italic;
+}
+.navbar-brand:hover {
+  color: var(--accent);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.navbar-user {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.navbar-user:hover {
+  background: var(--border);
+  color: var(--text);
+}
+
+.navbar-menu-wrap {
+  position: relative;
+}
+
+.navbar-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  min-width: 180px;
+  overflow: hidden;
+  z-index: 200;
+}
+
+.navbar-username {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  padding: 0.6rem 0.9rem 0.4rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.navbar-dropdown hr {
+  margin: 0.3rem 0;
+}
+
+.navbar-dropdown-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: background-color var(--transition);
+}
+.navbar-dropdown-item:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.navbar-logout {
+  color: var(--danger);
+  padding-bottom: 0.6rem;
+}
+.navbar-logout:hover {
+  background: var(--surface-alt);
+  color: var(--danger-hover);
+}

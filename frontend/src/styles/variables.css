@@ -1,0 +1,51 @@
+/* ─── Light theme (default) ───────────────────────────────────────────────── */
+:root {
+  --bg:           #f5f2ee;
+  --surface:      #fffefb;
+  --surface-alt:  #f0ede8;
+  --border:       #ddd9d3;
+  --border-focus: #a89880;
+  --text:         #2c2620;
+  --text-muted:   #7a6e65;
+  --text-faint:   #b0a89e;
+  --accent:       #8b6f5a;
+  --accent-hover: #6e5546;
+  --accent-text:  #fffefb;
+  --danger:       #b84040;
+  --danger-hover: #8f2f2f;
+  --success:      #4a7c59;
+
+  --radius:       6px;
+  --radius-lg:    12px;
+  --shadow-sm:    0 1px 3px rgba(0,0,0,0.07);
+  --shadow:       0 2px 8px rgba(0,0,0,0.09);
+  --shadow-lg:    0 8px 24px rgba(0,0,0,0.12);
+
+  --font-body:    "Georgia", "Times New Roman", serif;
+  --font-ui:      system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono:    "Courier New", Courier, monospace;
+
+  --transition:   0.15s ease;
+}
+
+/* ─── Dark theme ──────────────────────────────────────────────────────────── */
+[data-theme="dark"] {
+  --bg:           #1a1714;
+  --surface:      #242018;
+  --surface-alt:  #2e2924;
+  --border:       #3d3830;
+  --border-focus: #9b8a76;
+  --text:         #e8e2da;
+  --text-muted:   #9e9488;
+  --text-faint:   #5c554e;
+  --accent:       #c9a882;
+  --accent-hover: #e0c4a0;
+  --accent-text:  #1a1714;
+  --danger:       #d46060;
+  --danger-hover: #e07878;
+  --success:      #72b07e;
+
+  --shadow-sm:    0 1px 3px rgba(0,0,0,0.3);
+  --shadow:       0 2px 8px rgba(0,0,0,0.4);
+  --shadow-lg:    0 8px 24px rgba(0,0,0,0.5);
+}

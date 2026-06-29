@@ -1,0 +1,77 @@
+.settings-page {
+  min-height: calc(100dvh - 52px);
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.settings-inner {
+  width: 100%;
+  max-width: 520px;
+}
+
+.settings-inner > h2 {
+  margin-bottom: 2.5rem;
+  font-style: italic;
+  font-weight: normal;
+}
+
+.settings-section {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.settings-section:last-child { border-bottom: none; }
+
+.settings-section h3 {
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.85rem;
+}
+
+.settings-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.1rem;
+  line-height: 1.6;
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.2rem 0;
+  font-size: 0.9rem;
+}
+
+.settings-msg {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--success);
+  margin-bottom: 0.75rem;
+}
+
+.settings-warn {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--danger);
+  margin-bottom: 0.75rem;
+}
+
+.settings-2fa-on {
+  color: var(--success);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+
+.settings-section--danger h3 { color: var(--danger); }
+
+.settings-delete-confirm {
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
