@@ -187,4 +187,19 @@ router.put("/:id", async (req, res) => {
   }
 });
 
+// ─── DELETE /entries/:id ──────────────────────────────────────────────────────
+router.delete("/:id", async (req, res) => {
+  try {
+    const { rows } = await db.query(
+      "DELETE FROM entries WHERE id = $1 AND user_id = $2 RETURNING id",
+      [req.params.id, req.user.user_id]
+    );
+    if (!rows.length) return res.status(404).json({ error: "Entry not found" });
+    res.json({ ok: true });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: "Server error" });
+  }
+});
+
 module.exports = router;

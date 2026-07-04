@@ -56,6 +56,19 @@ export default function Journal() {
     }, 800);
   }
 
+  async function handleDeleteEntry(id) {
+    if (!window.confirm("Delete this entry? This can't be undone.")) return;
+    try {
+      await api.deleteEntry(id);
+      if (entry?.id === id) {
+        await loadEntry(null);
+      }
+      await loadList();
+    } catch (e) {
+      setError(e.message);
+    }
+  }
+
   async function handleNewEntry() {
     setLoading(true);
     try {
@@ -92,13 +105,18 @@ export default function Journal() {
         </div>
         <ul className="sidebar-list">
           {entries.map((e) => (
-            <li key={e.id}>
+            <li key={e.id} className="sidebar-entry">
               <button
                 className={`sidebar-item ${entry?.id === e.id ? "sidebar-item--active" : ""}`}
                 onClick={() => { loadEntry(e.id); setSidebarOpen(false); }}
               >
                 {e.entry_number}
               </button>
+              <button
+                className="sidebar-delete"
+                onClick={() => handleDeleteEntry(e.id)}
+                aria-label={`Delete entry ${e.entry_number}`}
+              >×</button>
             </li>
           ))}
         </ul>

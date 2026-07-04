@@ -49,6 +49,10 @@
 
 .sidebar-list { list-style: none; width: 100%; }
 
+.sidebar-entry {
+  position: relative;
+}
+
 .sidebar-item {
   display: block;
   width: 100%;
@@ -64,6 +68,24 @@
 }
 .sidebar-item:hover      { color: var(--text); background: var(--surface-alt); }
 .sidebar-item--active    { color: var(--accent); font-weight: 600; }
+
+.sidebar-delete {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--text-faint);
+  font-size: 0.65rem;
+  padding: 2px 3px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity var(--transition), color var(--transition);
+  line-height: 1;
+}
+.sidebar-entry:hover .sidebar-delete { opacity: 1; }
+.sidebar-delete:hover { color: #c0392b; }
 
 /* Mobile */
 .sidebar-toggle {

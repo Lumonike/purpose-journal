@@ -50,6 +50,7 @@ export const api = {
   newEntry: () => request("POST", "/entries"),
   saveResponse: (id, question_key, content) =>
     request("PUT", `/entries/${id}`, { question_key, content }),
+  deleteEntry: (id) => request("DELETE", `/entries/${id}`),
 
   // FFT
   fftCooldown: () => request("GET", "/fft/cooldown"),

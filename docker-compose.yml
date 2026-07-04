@@ -9,6 +9,8 @@ services:
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./backend/src/db/migrations:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "5432:5432"
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
       interval: 5s
@@ -34,7 +36,7 @@ services:
       ENTRY_ENCRYPTION_KEY: ${ENTRY_ENCRYPTION_KEY}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD}
     ports:
-      - "3001:3001"
+      - "4001:3001"
 
   frontend:
     build:
